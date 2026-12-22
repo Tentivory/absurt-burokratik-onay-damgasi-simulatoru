@@ -27,7 +27,8 @@ class BurokratikDamga:
             "İmza çok düzgün, şüpheli",
             "Kağıt ağırlığı 80gr yerine 79.7gr",
             "Tarih yanlış formatta yazılmış (gg/aa/yyyy yerine gün/ay/yıl)",
-            "Damga basacak kişinin ruh hali formda belirtilmemiş"
+            "Damga basacak kişinin ruh hali formda belirtilmemiş",
+            "Damganın üstüne başka bir damga basılması gerekiyor çünkü ilk damga yetersiz"
         ]
         print(f"⚠️  Bulunan sorun: {random.choice(sorunlar)}")
         time.sleep(1.5)
